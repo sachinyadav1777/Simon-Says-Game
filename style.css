@@ -1,0 +1,68 @@
+body {
+  text-align: center;
+}
+
+h1 {
+  background-color: bisque;
+  width: 400px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  border: 5px dashed #db3e5b;
+  border-radius: 15%;
+}
+
+.container {
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: rgb(128, 128, 128, 0.2);
+  box-shadow: 2px 2px 15px black;
+  margin: 0 auto;
+  border-radius: 10%;
+}
+
+.box1 {
+  width: 200px;
+  height: 200px;
+  background-color: #db3e5b;
+  border: 10px solid black;
+  border-radius: 20%;
+  margin: 1rem;
+}
+
+.box2 {
+  width: 200px;
+  height: 200px;
+  background-color: #63aac0;
+  border: 10px solid black;
+  border-radius: 20%;
+  margin: 1rem;
+}
+
+.box3 {
+  width: 200px;
+  height: 200px;
+  background-color: #f99b45;
+  border: 10px solid black;
+  border-radius: 20%;
+  margin: 1rem;
+}
+
+.box4 {
+  width: 200px;
+  height: 200px;
+  background-color: #819ff9;
+  border: 10px solid black;
+  border-radius: 20%;
+  margin: 1rem;
+}
+
+.gameFlash {
+  background-color: white;
+}
+
+.userFlash {
+  background-color: lightgreen;
+}
